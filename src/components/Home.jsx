@@ -33,11 +33,11 @@ export default function Home() {
               <i className='bx bxs-phone-call'></i>
             </a>
 
-            <a href="https://www.instagram.com/new_overdrive?igsh=MWs1aG0ydnR4anB0dA==" target="_blank" className="icon">
+            <a href="https://www.instagram.com/new_overdrive?igsh=MWs1aG0ydnR4anB0dA=="  className="icon">
               <i className='bx bxl-instagram'></i>
             </a>
 
-            <a href="https://facebook.com" target="_blank" className="icon">
+            <a href="https://facebook.com"  className="icon">
               <i className='bx bxl-facebook-circle'></i>
             </a>
           </div>
