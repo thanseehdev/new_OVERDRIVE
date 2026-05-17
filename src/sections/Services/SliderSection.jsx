@@ -99,7 +99,7 @@ export default function SliderSection() {
                   src={service.images[0]}
                   alt={service.title}
                   className="w-full h-full object-cover filter grayscale-[50%] group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
-                  onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1600705722908-bab1e61c0b4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'; }}
+                  
                 />
 
                 {/* Second Image (Fades in on hover) */}
@@ -115,10 +115,7 @@ export default function SliderSection() {
                 {/* GRADIENT OVERLAY */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500 pointer-events-none z-10"></div>
                 
-                {/* INDEX NUMBER */}
-                <div className="absolute top-6 left-6 font-bebas text-5xl text-white/10 group-hover:text-accent-500/20 transition-colors duration-500 pointer-events-none z-20">
-                  {service.index}
-                </div>
+              
               </div>
 
               {/* TEXT CONTENT */}
